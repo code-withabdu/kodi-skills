@@ -8,11 +8,12 @@
 | السكيل | ماذا يفعل | التحميل |
 |---|---|---|
 | **kodi-cv** | يجهّز سيرتك الذاتية لكل وظيفة: تقييم مطابقة، سيرة متوافقة مع ATS، رسالة تقديم، وأسئلة مقابلة. **بدون أي معلومة مزيّفة.** | [⬇ kodi-cv.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-cv.zip) |
+| **kodi-linkedin** | يقيّم بروفايلك في لينكدإن من 10، ويكتب لك 3 عناوين، ونبذة تشدّ من أول سطر، وخبرات كإنجازات، و3 منشورات، ورسالة لمسؤول التوظيف. **بدون أي معلومة مزيّفة.** | [⬇ kodi-linkedin.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-linkedin.zip) |
 
 ## طريقة التثبيت (مجاني)
 1. افتح **claude.ai** ← الإعدادات ← **Capabilities** وفعّل **Code execution and file creation**.
 2. اذهب إلى **Customize ← Skills** ← زر **+** ← **Upload a skill** وارفع ملف الـ zip كما هو (لا تفك الضغط).
-3. افتح محادثة جديدة واطلب المهمة، مثلًا: «جهّز سيرتي لهذه الوظيفة».
+3. افتح محادثة جديدة واطلب المهمة، مثلًا: «جهّز سيرتي لهذه الوظيفة» أو «حسّن بروفايلي في لينكدإن».
 
 شرح مصوّر وأمر جاهز لـ ChatGPT وGemini: **[codewithabdu.vercel.app/s/cv](https://codewithabdu.vercel.app/s/cv)**
 
