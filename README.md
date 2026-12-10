@@ -9,6 +9,8 @@
 |---|---|---|
 | **kodi-cv** | يجهّز سيرتك الذاتية لكل وظيفة: تقييم مطابقة، سيرة متوافقة مع ATS، رسالة تقديم، وأسئلة مقابلة. **بدون أي معلومة مزيّفة.** | [⬇ kodi-cv.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-cv.zip) |
 | **kodi-linkedin** | يقيّم بروفايلك في لينكدإن من 10، ويكتب لك 3 عناوين، ونبذة تشدّ من أول سطر، وخبرات كإنجازات، و3 منشورات، ورسالة لمسؤول التوظيف. **بدون أي معلومة مزيّفة.** | [⬇ kodi-linkedin.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-linkedin.zip) |
+| **kodi-jobs** | صياد الوظائف: يبحث عن وظائف **حقيقية** بروابطها في الخليج والسودان وعن بُعد، ويقيّم كل وظيفة على سيرتك من 10، ويستبعد الفخاخ والإعلانات المشبوهة، ويجهّز لك سيرة ورسالة لكل وظيفة تختارها. **أنت من يرسل.** | [⬇ kodi-jobs.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-jobs.zip) |
+| **kodi-interview** | كودي المحاور: مقابلة عمل تجريبية لوظيفة محددة، سؤال بعد سؤال، ويقيّم كل إجابة من 10 ويعيد كتابتها **من خبرتك الحقيقية فقط**، ثم 3 أسئلة ذكية تسألها أنت وقائمة ليوم المقابلة. | [⬇ kodi-interview.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-interview.zip) |
 
 ## طريقة التثبيت (مجاني)
 1. افتح **claude.ai** ← الإعدادات ← **Capabilities** وفعّل **Code execution and file creation**.
