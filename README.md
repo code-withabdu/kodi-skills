@@ -13,6 +13,8 @@
 | **kodi-interview** | كودي المحاور: مقابلة عمل تجريبية لوظيفة محددة، سؤال بعد سؤال، ويقيّم كل إجابة من 10 ويعيد كتابتها **من خبرتك الحقيقية فقط**، ثم 3 أسئلة ذكية تسألها أنت وقائمة ليوم المقابلة. | [⬇ kodi-interview.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-interview.zip) |
 | **kodi-salary** | كودي يفاوض على الراتب: يبحث عن رواتب **حقيقية** بمصادرها لوظيفتك ومدينتك، ويقارن عرضك بالسوق، ويكتب لك ردًّا مهذبًا وسكربت مكالمة وسطرًا لو قالوا لا. **أنت من يرسل.** | [⬇ kodi-salary.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-salary.zip) |
 | **kodi-quiz** | اختبار من ملزمتك: ارفع ملف المحاضرة وكودي يختبرك منه **فقط**، سؤال بعد سؤال مع السبب ورقم الصفحة، ثم درجتك وأضعف موضوعين وخطة مراجعة حتى الامتحان. | [⬇ kodi-quiz.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-quiz.zip) |
+| **kodi-scholarship** | خطاب المنحة: يجيب الموعد والشروط من **الصفحة الرسمية** بروابطها، ويكتب خطابك من قصتك الحقيقية فقط، ثم يراجعه على معايير اللجنة ويكشف العبارات المستهلكة. | [⬇ kodi-scholarship.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-scholarship.zip) |
+| **kodi-freelance** | فريلانس من الصفر: يتأكد أي منصات تقبلك، ويبحث عن الطلب والأسعار **الحقيقية بمصادرها**، ويختار خدمة واحدة ويكتب البروفايل و3 باقات وأول عرض، وينبهك لطرق النصب. | [⬇ kodi-freelance.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-freelance.zip) |
 
 ## طريقة التثبيت (مجاني)
 1. افتح **claude.ai** ← الإعدادات ← **Capabilities** وفعّل **Code execution and file creation**.
