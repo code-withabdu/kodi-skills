@@ -11,6 +11,8 @@
 | **kodi-linkedin** | يقيّم بروفايلك في لينكدإن من 10، ويكتب لك 3 عناوين، ونبذة تشدّ من أول سطر، وخبرات كإنجازات، و3 منشورات، ورسالة لمسؤول التوظيف. **بدون أي معلومة مزيّفة.** | [⬇ kodi-linkedin.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-linkedin.zip) |
 | **kodi-jobs** | صياد الوظائف: يبحث عن وظائف **حقيقية** بروابطها في الخليج والسودان وعن بُعد، ويقيّم كل وظيفة على سيرتك من 10، ويستبعد الفخاخ والإعلانات المشبوهة، ويجهّز لك سيرة ورسالة لكل وظيفة تختارها. **أنت من يرسل.** | [⬇ kodi-jobs.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-jobs.zip) |
 | **kodi-interview** | كودي المحاور: مقابلة عمل تجريبية لوظيفة محددة، سؤال بعد سؤال، ويقيّم كل إجابة من 10 ويعيد كتابتها **من خبرتك الحقيقية فقط**، ثم 3 أسئلة ذكية تسألها أنت وقائمة ليوم المقابلة. | [⬇ kodi-interview.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-interview.zip) |
+| **kodi-salary** | كودي يفاوض على الراتب: يبحث عن رواتب **حقيقية** بمصادرها لوظيفتك ومدينتك، ويقارن عرضك بالسوق، ويكتب لك ردًّا مهذبًا وسكربت مكالمة وسطرًا لو قالوا لا. **أنت من يرسل.** | [⬇ kodi-salary.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-salary.zip) |
+| **kodi-quiz** | اختبار من ملزمتك: ارفع ملف المحاضرة وكودي يختبرك منه **فقط**، سؤال بعد سؤال مع السبب ورقم الصفحة، ثم درجتك وأضعف موضوعين وخطة مراجعة حتى الامتحان. | [⬇ kodi-quiz.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-quiz.zip) |
 
 ## طريقة التثبيت (مجاني)
 1. افتح **claude.ai** ← الإعدادات ← **Capabilities** وفعّل **Code execution and file creation**.
