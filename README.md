@@ -15,6 +15,9 @@
 | **kodi-quiz** | اختبار من ملزمتك: ارفع ملف المحاضرة وكودي يختبرك منه **فقط**، سؤال بعد سؤال مع السبب ورقم الصفحة، ثم درجتك وأضعف موضوعين وخطة مراجعة حتى الامتحان. | [⬇ kodi-quiz.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-quiz.zip) |
 | **kodi-scholarship** | خطاب المنحة: يجيب الموعد والشروط من **الصفحة الرسمية** بروابطها، ويكتب خطابك من قصتك الحقيقية فقط، ثم يراجعه على معايير اللجنة ويكشف العبارات المستهلكة. | [⬇ kodi-scholarship.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-scholarship.zip) |
 | **kodi-freelance** | فريلانس من الصفر: يتأكد أي منصات تقبلك، ويبحث عن الطلب والأسعار **الحقيقية بمصادرها**، ويختار خدمة واحدة ويكتب البروفايل و3 باقات وأول عرض، وينبهك لطرق النصب. | [⬇ kodi-freelance.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-freelance.zip) |
+| **kodi-plan** | خطة 2027: يساعدك تختار **هدفًا واحدًا** ويحوّله إلى خطة 12 أسبوعًا تناسب وقتك الحقيقي، مع نسخة 10 دقائق للأيام المزدحمة وقاعدة للأسبوع الذي يضيع. | [⬇ kodi-plan.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-plan.zip) |
+| **kodi-bot** | بوت الردود: دليل خطوة بخطوة لبناء بوت يردّ على تعليقات إنستغرام ويرسل الرابط في الخاص **بواجهة Meta الرسمية**. المفتاح السري تدخله أنت بنفسك. | [⬇ kodi-bot.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-bot.zip) |
+| **kodi-budget** | ميزانية الشهر: يعرض أين يذهب راتبك **أولًا**، ثم يرتّبه: ادخار صغير، ثم الثابت، ثم حد لكل أسبوع. **ليست استشارة مالية.** | [⬇ kodi-budget.zip](https://github.com/code-withabdu/kodi-skills/releases/latest/download/kodi-budget.zip) |
 
 ## طريقة التثبيت (مجاني)
 1. افتح **claude.ai** ← الإعدادات ← **Capabilities** وفعّل **Code execution and file creation**.
